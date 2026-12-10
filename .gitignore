@@ -1,0 +1,24 @@
+# Claude settings
+.claude/
+
+# environments / secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# child data - never commit
+sessions/
+*.7z
+**/video.avi
+**/video.mp4
+
+# stimulus videos (large / third-party); events files are fine to share
+scbos/stimuli/*.mp4
+
+# downloaded by setup.sh
+scbos/models/*.task
+
+__pycache__/
+*.pyc
